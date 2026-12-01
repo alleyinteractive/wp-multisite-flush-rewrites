@@ -8,7 +8,7 @@
  * Author URI: https://github.com/alleyinteractive/wp-multisite-flush-rewrites
  * Requires at least: 5.9
  * Requires PHP: 8.3
- * Tested up to: 7.1
+ * Tested up to: 7.1.5
  *
  * @package wp-multisite-flush-rewrite
  */
